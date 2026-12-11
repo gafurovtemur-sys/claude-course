@@ -1,0 +1,7 @@
+name = input("Как тебя зовут? ")
+age = int(input("Skolko tebe let? "))
+print( "Vam seychas " , age , " goda" )
+x = int( 100-age )
+print("Cherez ", x , "let vam budet 100 ")
+y = int( 2026 - age + 100)
+print(" Vam " , y , "godu budet 100")
